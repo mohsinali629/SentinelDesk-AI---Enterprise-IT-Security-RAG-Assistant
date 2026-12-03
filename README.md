@@ -1,7 +1,8 @@
 # Enterprise IT Support & Security Operations Knowledge Assistant (SentinelDesk RAG)
 
 A production-grade, end-to-end **Retrieval-Augmented Generation (RAG)** system built with **LangChain**, **FastAPI**, **ChromaDB**, **BM25 + Reciprocal Rank Fusion (RRF)**, and **React + Vite**.
-
+## Check Real Project At GitHub
+[Visit Git Hub](https://github.com/mohsinali629/SentinelDesk-AI---Enterprise-IT-Security-RAG-Assistant)
 ## Problem & Intended Users
 
 Modern IT Support and Security Operations (SOC) teams rely on dozens of scattered runbooks, access policies, network SOPs, and compliance documents across PDF, DOCX, Markdown, and CSV formats. Searching them manually slows down incident resolution and risks exposing restricted security procedures or citing outdated policies.
@@ -103,3 +104,13 @@ Open `http://localhost:5173` in your browser.
   - Embeddings remain anchored to the configured embedding model (`text-embedding-3-small`) so switching chat LLM providers does not require re-indexing the vector store.
   - Heuristic prompt-injection detection catches common override patterns, while complex adversarial obfuscation relies on system-prompt hardening and strict citation validation.
   - Document-level vs chunk-level evaluation: keyword/answer matching is automated and may under-score valid paraphrases compared to human review.
+
+# Web Application Visuals
+  ## Home Page
+  ![Home Page](frontend/public/Home%20Page.png)
+  ## AI Knowledge Assistant
+  ![AI Knowledge Assistant](frontend/public/Knowledge%20Assistant.png)
+  ## Evaluation Results
+  ![Evaluation Results](frontend/public/Evaluation.png)
+  ## About & Tech
+  ![About & Tech](frontend/public/About%20&%20Tech.png)
