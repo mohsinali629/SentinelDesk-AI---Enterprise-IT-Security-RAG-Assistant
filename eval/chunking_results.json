@@ -1,0 +1,32 @@
+[
+  {
+    "config": "Config A",
+    "chunk_size": 300,
+    "chunk_overlap": 50,
+    "total_chunks": 97,
+    "avg_chunk_chars": 213.2,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 1.0
+  },
+  {
+    "config": "Config B",
+    "chunk_size": 600,
+    "chunk_overlap": 100,
+    "total_chunks": 51,
+    "avg_chunk_chars": 411.3,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 1.0
+  },
+  {
+    "config": "Config C",
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "total_chunks": 30,
+    "avg_chunk_chars": 684.8,
+    "hit_at_1": 0.9,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 0.95
+  }
+]

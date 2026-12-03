@@ -1,0 +1,6 @@
+software_name,category,approval_required,installer_source,license_tier,notes
+VS Code,Developer IDE,No (Pre-Approved),Jamf / Intune,Free,Use approved extensions only
+Docker Desktop,Containers,No (Pre-Approved),Jamf / Intune,Enterprise,Configured with corporate registry
+1Password Enterprise,Password Manager,No (Mandatory),Auto-Provisioned,Enterprise,Required for all staff
+JetBrains IntelliJ IDEA,Developer IDE,Manager Approval,Jira SOFTREQ,Paid ($599/yr),Engineering & Data teams
+Figma Organization,Design,Manager + Design Lead,Jira SOFTREQ,Paid ($540/yr),Product & UX teams

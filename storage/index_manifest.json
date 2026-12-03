@@ -1,0 +1,230 @@
+{
+  "__meta__": {
+    "chunk_params": "600:100",
+    "embed_model": "text-embedding-3-small"
+  },
+  "ac_mfa_and_passwordless_policy_v2.docx": {
+    "file_hash": "f307442965373d284d157f85268112a306ba09ba52fbb542f512d42bd59f042f",
+    "chunk_count": 2,
+    "category": "access_control",
+    "access_level": "employee",
+    "version": "2.0",
+    "status": "active"
+  },
+  "ac_password_policy_v1_deprecated.md": {
+    "file_hash": "d8e513e0a2adc8a6736407fa97041f301e5ed03c985584772218aadf2ab07154",
+    "chunk_count": 1,
+    "category": "access_control",
+    "access_level": "employee",
+    "version": "1.0",
+    "status": "deprecated"
+  },
+  "ac_privileged_access_pam_sop.pdf": {
+    "file_hash": "c5f3ce1127b3f484b4ca464e07b83126e6e98446c42db287cc57df462d89428c",
+    "chunk_count": 2,
+    "category": "access_control",
+    "access_level": "security_admin",
+    "version": "2.2",
+    "status": "active"
+  },
+  "ac_rbac_provisioning_guide.md": {
+    "file_hash": "5115274618633eded926e64246d23e5430418b2c744ebeddf04229183ef25548",
+    "chunk_count": 2,
+    "category": "access_control",
+    "access_level": "it_staff",
+    "version": "1.9",
+    "status": "active"
+  },
+  "ac_rbac_role_matrix.csv": {
+    "file_hash": "cc93814d01146290cc09220bb0eadc00cdc3da73f070357880ae14e241c8b469",
+    "chunk_count": 1,
+    "category": "access_control",
+    "access_level": "employee",
+    "version": "2.0",
+    "status": "active"
+  },
+  "ac_service_account_governance.docx": {
+    "file_hash": "f1628ee57ba28eab6ebba33ebdd1ed8866c61cfde52826648ffa6f88b781e84e",
+    "chunk_count": 1,
+    "category": "access_control",
+    "access_level": "it_staff",
+    "version": "1.5",
+    "status": "active"
+  },
+  "hd_approved_software_catalog.csv": {
+    "file_hash": "7b46c596beca0713178dab54afd5094fa0d5bd0518cd8022301c0ae7680949bd",
+    "chunk_count": 2,
+    "category": "helpdesk_sop",
+    "access_level": "employee",
+    "version": "2.3",
+    "status": "active"
+  },
+  "hd_laptop_onboarding_provisioning.pdf": {
+    "file_hash": "093399238217bea85334941c0d77cbdd954a5097a438f221ee571e3d30e7019c",
+    "chunk_count": 2,
+    "category": "helpdesk_sop",
+    "access_level": "employee",
+    "version": "2.0",
+    "status": "active"
+  },
+  "hd_printer_and_wifi_troubleshooting.md": {
+    "file_hash": "c6d955a43c7400940222f0e1c52a86167c49d803c930ad2b937b55668888ca24",
+    "chunk_count": 1,
+    "category": "helpdesk_sop",
+    "access_level": "employee",
+    "version": "1.4",
+    "status": "active"
+  },
+  "hd_software_request_approval.docx": {
+    "file_hash": "5a6ccdc8177599c4d1e72bc40e0c79852fd79e6b323e099344fca5b03c26c38f",
+    "chunk_count": 2,
+    "category": "helpdesk_sop",
+    "access_level": "employee",
+    "version": "1.7",
+    "status": "active"
+  },
+  "hd_ticket_triage_sla_guide.md": {
+    "file_hash": "00dbe16866ead125a1baf8d9116989a90aeaf8335dc5db6d4ebeacab8d43e7e3",
+    "chunk_count": 2,
+    "category": "helpdesk_sop",
+    "access_level": "employee",
+    "version": "2.1",
+    "status": "active"
+  },
+  "ir_database_failover_runbook.pdf": {
+    "file_hash": "5d2ad65e7e9c85769c3e94766255ca8c019f2b8779fa19005ce3bc5c619d1889",
+    "chunk_count": 2,
+    "category": "incident_response",
+    "access_level": "it_staff",
+    "version": "2.1",
+    "status": "active"
+  },
+  "ir_ddos_mitigation_guide.md": {
+    "file_hash": "ecb1f88c84bbdaf4da37b9b08875a504cd648c84458cfb5a2bcd2ee19bb08aa8",
+    "chunk_count": 2,
+    "category": "incident_response",
+    "access_level": "it_staff",
+    "version": "1.4",
+    "status": "active"
+  },
+  "ir_escalation_matrix.csv": {
+    "file_hash": "10144dfe75ca8f7a705e926e70e8fd0d968d422e4b2981217c85757ee84cbb67",
+    "chunk_count": 2,
+    "category": "incident_response",
+    "access_level": "it_staff",
+    "version": "2.0",
+    "status": "active"
+  },
+  "ir_p1_critical_outage_runbook.pdf": {
+    "file_hash": "3a5e23cfadb87319ad1d7e2748ba0e2ec49b031aba0868e3c12c50aeefe9e9e9",
+    "chunk_count": 3,
+    "category": "incident_response",
+    "access_level": "it_staff",
+    "version": "2.3",
+    "status": "active"
+  },
+  "ir_phishing_triage_sop.md": {
+    "file_hash": "b37a8b2ad68fe6b1afd8f08f22f99982be5fc78b85f7fa443862cf69f1c78496",
+    "chunk_count": 2,
+    "category": "incident_response",
+    "access_level": "employee",
+    "version": "1.8",
+    "status": "active"
+  },
+  "ir_ransomware_containment_playbook.docx": {
+    "file_hash": "afd115040de6d7f7584bdae2cd00b2e92e00d765feedc73db0bf35b0616d0c9f",
+    "chunk_count": 3,
+    "category": "incident_response",
+    "access_level": "security_admin",
+    "version": "3.0",
+    "status": "active"
+  },
+  "nc_approved_ports_allowlist.csv": {
+    "file_hash": "7d98ebe3d34cd7387c54230b50d01c4549f893718e2c996cd405cc6c9e89439f",
+    "chunk_count": 2,
+    "category": "network_cloud",
+    "access_level": "it_staff",
+    "version": "1.5",
+    "status": "active"
+  },
+  "nc_aws_azure_cloud_guardrails.docx": {
+    "file_hash": "3fa6e7626ca09f6a60df7db0cc23fa1b3d03aacf3d3d4f06aa5e6a1fe777efcd",
+    "chunk_count": 2,
+    "category": "network_cloud",
+    "access_level": "it_staff",
+    "version": "2.0",
+    "status": "active"
+  },
+  "nc_dns_tls_certificate_sop.md": {
+    "file_hash": "b33d1e7d90e3222592f1f0cc90b1697d6f33fc5db90d8e915b4e6ea541a3bf0f",
+    "chunk_count": 2,
+    "category": "network_cloud",
+    "access_level": "it_staff",
+    "version": "1.3",
+    "status": "active"
+  },
+  "nc_firewall_change_request_sop.md": {
+    "file_hash": "748c459850b6436585fdaa972fbe2963efa00b45dbf1eab7b2940ee039e5dc2e",
+    "chunk_count": 2,
+    "category": "network_cloud",
+    "access_level": "it_staff",
+    "version": "1.6",
+    "status": "active"
+  },
+  "nc_vpn_remote_access_v1_deprecated.md": {
+    "file_hash": "d771c8ac7396ebfadc808a29a74d58184157f02459d998152598caf5c1e5a0a1",
+    "chunk_count": 1,
+    "category": "network_cloud",
+    "access_level": "employee",
+    "version": "1.0",
+    "status": "deprecated"
+  },
+  "nc_vpn_remote_access_v2.pdf": {
+    "file_hash": "35fa6dc832a52d04369e37eed65aa0d8d66d8370074db65a300842ab0f1dbfa1",
+    "chunk_count": 2,
+    "category": "network_cloud",
+    "access_level": "employee",
+    "version": "2.1",
+    "status": "active"
+  },
+  "sc_byod_and_removable_media_policy.md": {
+    "file_hash": "f4f5c53594a5db36278b6aacd30fbb7b4dcdfe75a125dbcdd1261171e047016c",
+    "chunk_count": 2,
+    "category": "security_compliance",
+    "access_level": "employee",
+    "version": "1.8",
+    "status": "active"
+  },
+  "sc_data_classification_retention.docx": {
+    "file_hash": "1d90a4cc8e530e41a961fcb211602d13cc76d57ddb11247ba8601832775ebea4",
+    "chunk_count": 1,
+    "category": "security_compliance",
+    "access_level": "employee",
+    "version": "2.0",
+    "status": "active"
+  },
+  "sc_siem_detection_rules_summary.csv": {
+    "file_hash": "cb6cc2caf49d1562d8a9de5435d2a90839d5979c7d6458b824f0b8464fc07dfc",
+    "chunk_count": 2,
+    "category": "security_compliance",
+    "access_level": "security_admin",
+    "version": "2.1",
+    "status": "active"
+  },
+  "sc_soc2_audit_evidence_guide.md": {
+    "file_hash": "d432ffc1b8d57540e7549dc9320e1bdeb2d3cbe239a0442f66010b286b518d81",
+    "chunk_count": 1,
+    "category": "security_compliance",
+    "access_level": "security_admin",
+    "version": "1.5",
+    "status": "active"
+  },
+  "sc_vulnerability_patching_sla.pdf": {
+    "file_hash": "45d436393812d70422f9e91eca316d0592edd94417dd932b256380b64c5b3fa9",
+    "chunk_count": 2,
+    "category": "security_compliance",
+    "access_level": "it_staff",
+    "version": "2.4",
+    "status": "active"
+  }
+}

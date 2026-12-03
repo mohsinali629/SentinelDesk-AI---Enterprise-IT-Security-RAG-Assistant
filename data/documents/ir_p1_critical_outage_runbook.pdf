@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1863 >> stream
+BT
+/F1 14 Tf
+1 0 0 1 54 750 Tm
+(P1 Critical Production Outage Runbook) Tj
+/F1 12 Tf
+1 0 0 1 54 716 Tm
+(1. Severity Classification) Tj
+/F1 10 Tf
+1 0 0 1 54 699 Tm
+(A Priority 1 \(P1\) Critical Outage is declared when a core customer-facing service,) Tj
+/F1 10 Tf
+1 0 0 1 54 684 Tm
+(authentication gateway, or corporate network backbone is completely unavailable or) Tj
+/F1 10 Tf
+1 0 0 1 54 669 Tm
+(experiencing greater than 25% error rate for more than 5 minutes.) Tj
+/F1 12 Tf
+1 0 0 1 54 639 Tm
+(2. Initial Response & War Room) Tj
+/F1 10 Tf
+1 0 0 1 54 622 Tm
+(The on-call Site Reliability Engineer \(SRE\) must acknowledge the P1 PagerDuty) Tj
+/F1 10 Tf
+1 0 0 1 54 607 Tm
+(alert within 5 minutes. Within 10 minutes of acknowledgement, the Incident) Tj
+/F1 10 Tf
+1 0 0 1 54 592 Tm
+(Commander \(IC\) must open the dedicated Slack channel #inc-p1-warroom and launch) Tj
+/F1 10 Tf
+1 0 0 1 54 577 Tm
+(the Zoom bridge link pinned in the #ops-status channel.) Tj
+/F1 12 Tf
+1 0 0 1 54 547 Tm
+(3. Status Page & Executive Escalation) Tj
+/F1 10 Tf
+1 0 0 1 54 530 Tm
+(External status updates on status.enterprise-it.internal must be posted every 30) Tj
+/F1 10 Tf
+1 0 0 1 54 515 Tm
+(minutes until resolution. If a P1 outage exceeds 45 minutes, the IC must notify) Tj
+/F1 10 Tf
+1 0 0 1 54 500 Tm
+(the VP of Engineering and Chief Information Security Officer \(CISO\) via the) Tj
+/F1 10 Tf
+1 0 0 1 54 485 Tm
+(executive paging group.) Tj
+/F1 12 Tf
+1 0 0 1 54 455 Tm
+(4. Post-Incident Review \(PIR\)) Tj
+/F1 10 Tf
+1 0 0 1 54 438 Tm
+(A blameless Post-Incident Review document must be drafted within 48 hours of) Tj
+/F1 10 Tf
+1 0 0 1 54 423 Tm
+(resolution and reviewed in the weekly Reliability Council meeting. Every P1 PIR) Tj
+/F1 10 Tf
+1 0 0 1 54 408 Tm
+(requires at least two preventive action items with assigned owners and target) Tj
+/F1 10 Tf
+1 0 0 1 54 393 Tm
+(dates.) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002156 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2226
+%%EOF

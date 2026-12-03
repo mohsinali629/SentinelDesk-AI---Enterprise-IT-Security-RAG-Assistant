@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1194 >> stream
+BT
+/F1 14 Tf
+1 0 0 1 54 750 Tm
+(Privileged Access Management \(PAM\) & Just-In-Time Elevation SOP) Tj
+/F1 12 Tf
+1 0 0 1 54 716 Tm
+(1. Zero Standing Privileges) Tj
+/F1 10 Tf
+1 0 0 1 54 699 Tm
+(Production AWS root, Azure Global Administrator, and Domain Admin accounts must) Tj
+/F1 10 Tf
+1 0 0 1 54 684 Tm
+(maintain zero standing privileges. All administrative tasks require Just-In-Time) Tj
+/F1 10 Tf
+1 0 0 1 54 669 Tm
+(\(JIT\) elevation via CyberArk Privilege Cloud.) Tj
+/F1 12 Tf
+1 0 0 1 54 639 Tm
+(2. Approval & Time-Bound Grants) Tj
+/F1 10 Tf
+1 0 0 1 54 622 Tm
+(JIT elevation requests require a valid Jira Change Ticket ID and peer approval) Tj
+/F1 10 Tf
+1 0 0 1 54 607 Tm
+(from a second Security Admin. Elevated sessions are automatically terminated after) Tj
+/F1 10 Tf
+1 0 0 1 54 592 Tm
+(a maximum duration of 2 hours.) Tj
+/F1 12 Tf
+1 0 0 1 54 562 Tm
+(3. Break-Glass Emergency Accounts) Tj
+/F1 10 Tf
+1 0 0 1 54 545 Tm
+(Two physical break-glass accounts \(`bg-azure-01` and `bg-aws-01`\) are stored in) Tj
+/F1 10 Tf
+1 0 0 1 54 530 Tm
+(dual-custody hardware safes. Any login to a break-glass account triggers an) Tj
+/F1 10 Tf
+1 0 0 1 54 515 Tm
+(immediate P1 alert to the CISO and SOC.) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001487 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1557
+%%EOF

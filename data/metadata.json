@@ -1,0 +1,282 @@
+[
+  {
+    "source": "ir_p1_critical_outage_runbook.pdf",
+    "title": "P1 Critical Production Outage Runbook",
+    "category": "incident_response",
+    "version": "2.3",
+    "effective_date": "2026-01-15",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "pdf"
+  },
+  {
+    "source": "ir_ransomware_containment_playbook.docx",
+    "title": "Ransomware Containment & Eradication Playbook",
+    "category": "incident_response",
+    "version": "3.0",
+    "effective_date": "2026-02-01",
+    "access_level": "security_admin",
+    "status": "active",
+    "format": "docx"
+  },
+  {
+    "source": "ir_phishing_triage_sop.md",
+    "title": "Phishing & Suspicious Email Triage SOP",
+    "category": "incident_response",
+    "version": "1.8",
+    "effective_date": "2025-11-20",
+    "access_level": "employee",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "ir_ddos_mitigation_guide.md",
+    "title": "DDoS Detection & Traffic Scrubbing Guide",
+    "category": "incident_response",
+    "version": "1.4",
+    "effective_date": "2025-10-10",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "ir_database_failover_runbook.pdf",
+    "title": "PostgreSQL Primary Database Failover Runbook",
+    "category": "incident_response",
+    "version": "2.1",
+    "effective_date": "2026-01-05",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "pdf"
+  },
+  {
+    "source": "ir_escalation_matrix.csv",
+    "title": "Incident Escalation & On-Call Contact Matrix",
+    "category": "incident_response",
+    "version": "2.0",
+    "effective_date": "2026-01-20",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "csv"
+  },
+  {
+    "source": "ac_mfa_and_passwordless_policy_v2.docx",
+    "title": "Enterprise MFA & Passwordless Authentication Policy",
+    "category": "access_control",
+    "version": "2.0",
+    "effective_date": "2026-01-10",
+    "access_level": "employee",
+    "status": "active",
+    "format": "docx"
+  },
+  {
+    "source": "ac_password_policy_v1_deprecated.md",
+    "title": "Legacy Password Policy (DEPRECATED)",
+    "category": "access_control",
+    "version": "1.0",
+    "effective_date": "2023-04-01",
+    "access_level": "employee",
+    "status": "deprecated",
+    "format": "md"
+  },
+  {
+    "source": "ac_privileged_access_pam_sop.pdf",
+    "title": "Privileged Access Management (PAM) & Just-In-Time Elevation SOP",
+    "category": "access_control",
+    "version": "2.2",
+    "effective_date": "2026-02-10",
+    "access_level": "security_admin",
+    "status": "active",
+    "format": "pdf"
+  },
+  {
+    "source": "ac_rbac_provisioning_guide.md",
+    "title": "Role-Based Access Control (RBAC) & Joiner-Mover-Leaver Guide",
+    "category": "access_control",
+    "version": "1.9",
+    "effective_date": "2025-12-01",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "ac_service_account_governance.docx",
+    "title": "Service Account & API Key Governance Standard",
+    "category": "access_control",
+    "version": "1.5",
+    "effective_date": "2025-11-15",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "docx"
+  },
+  {
+    "source": "ac_rbac_role_matrix.csv",
+    "title": "Enterprise RBAC Role & Resource Permission Matrix",
+    "category": "access_control",
+    "version": "2.0",
+    "effective_date": "2026-01-15",
+    "access_level": "employee",
+    "status": "active",
+    "format": "csv"
+  },
+  {
+    "source": "nc_vpn_remote_access_v2.pdf",
+    "title": "Corporate WireGuard VPN & Zero-Trust Remote Access SOP",
+    "category": "network_cloud",
+    "version": "2.1",
+    "effective_date": "2026-01-25",
+    "access_level": "employee",
+    "status": "active",
+    "format": "pdf"
+  },
+  {
+    "source": "nc_vpn_remote_access_v1_deprecated.md",
+    "title": "Legacy Cisco AnyConnect VPN Guide (DEPRECATED)",
+    "category": "network_cloud",
+    "version": "1.0",
+    "effective_date": "2023-06-01",
+    "access_level": "employee",
+    "status": "deprecated",
+    "format": "md"
+  },
+  {
+    "source": "nc_aws_azure_cloud_guardrails.docx",
+    "title": "AWS & Azure Cloud Infrastructure Security Guardrails",
+    "category": "network_cloud",
+    "version": "2.0",
+    "effective_date": "2026-01-12",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "docx"
+  },
+  {
+    "source": "nc_firewall_change_request_sop.md",
+    "title": "Firewall Rule & Security Group Change SOP",
+    "category": "network_cloud",
+    "version": "1.6",
+    "effective_date": "2025-12-10",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "nc_dns_tls_certificate_sop.md",
+    "title": "Internal DNS & TLS Certificate Lifecycle SOP",
+    "category": "network_cloud",
+    "version": "1.3",
+    "effective_date": "2025-10-25",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "nc_approved_ports_allowlist.csv",
+    "title": "Approved Network Ports & Protocols Allowlist",
+    "category": "network_cloud",
+    "version": "1.5",
+    "effective_date": "2026-01-08",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "csv"
+  },
+  {
+    "source": "hd_laptop_onboarding_provisioning.pdf",
+    "title": "Employee Laptop Provisioning & Zero-Touch Enrollment SOP",
+    "category": "helpdesk_sop",
+    "version": "2.0",
+    "effective_date": "2026-01-18",
+    "access_level": "employee",
+    "status": "active",
+    "format": "pdf"
+  },
+  {
+    "source": "hd_software_request_approval.docx",
+    "title": "Software Procurement & License Approval SOP",
+    "category": "helpdesk_sop",
+    "version": "1.7",
+    "effective_date": "2025-11-30",
+    "access_level": "employee",
+    "status": "active",
+    "format": "docx"
+  },
+  {
+    "source": "hd_ticket_triage_sla_guide.md",
+    "title": "IT Helpdesk Ticket Triage & SLA Guide",
+    "category": "helpdesk_sop",
+    "version": "2.1",
+    "effective_date": "2026-01-05",
+    "access_level": "employee",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "hd_printer_and_wifi_troubleshooting.md",
+    "title": "Corporate Wi-Fi (CorpNet-8021X) & Secure Print Guide",
+    "category": "helpdesk_sop",
+    "version": "1.4",
+    "effective_date": "2025-09-15",
+    "access_level": "employee",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "hd_approved_software_catalog.csv",
+    "title": "Pre-Approved Enterprise Software Catalog",
+    "category": "helpdesk_sop",
+    "version": "2.3",
+    "effective_date": "2026-02-01",
+    "access_level": "employee",
+    "status": "active",
+    "format": "csv"
+  },
+  {
+    "source": "sc_vulnerability_patching_sla.pdf",
+    "title": "Vulnerability Management & Patching SLA Policy",
+    "category": "security_compliance",
+    "version": "2.4",
+    "effective_date": "2026-01-22",
+    "access_level": "it_staff",
+    "status": "active",
+    "format": "pdf"
+  },
+  {
+    "source": "sc_data_classification_retention.docx",
+    "title": "Data Classification & Retention Policy",
+    "category": "security_compliance",
+    "version": "2.0",
+    "effective_date": "2025-12-15",
+    "access_level": "employee",
+    "status": "active",
+    "format": "docx"
+  },
+  {
+    "source": "sc_soc2_audit_evidence_guide.md",
+    "title": "SOC 2 Type II Audit & Evidence Collection Guide",
+    "category": "security_compliance",
+    "version": "1.5",
+    "effective_date": "2026-01-03",
+    "access_level": "security_admin",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "sc_byod_and_removable_media_policy.md",
+    "title": "BYOD & Removable Media Security Policy",
+    "category": "security_compliance",
+    "version": "1.8",
+    "effective_date": "2025-11-05",
+    "access_level": "employee",
+    "status": "active",
+    "format": "md"
+  },
+  {
+    "source": "sc_siem_detection_rules_summary.csv",
+    "title": "SOC SIEM High-Priority Detection Rules Catalog",
+    "category": "security_compliance",
+    "version": "2.1",
+    "effective_date": "2026-02-05",
+    "access_level": "security_admin",
+    "status": "active",
+    "format": "csv"
+  }
+]

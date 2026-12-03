@@ -1,0 +1,5 @@
+severity,initial_ack_sla,war_room_channel,primary_owner,escalation_target,update_cadence
+P1-Critical,5 minutes,#inc-p1-warroom,On-Call SRE,VP Engineering & CISO (after 45m),Every 30 minutes
+P2-High,15 minutes,#inc-p2-triage,Tier-2 Ops Lead,Engineering Manager (after 2h),Every 1 hour
+P3-Medium,2 hours,#helpdesk-ops,Tier-1 Support,Team Lead (after 8h),Every 4 hours
+P4-Low,1 business day,Jira Service Desk,Assigned Analyst,Service Owner (after 3d),Daily

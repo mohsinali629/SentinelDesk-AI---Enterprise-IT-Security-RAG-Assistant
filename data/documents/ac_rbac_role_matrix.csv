@@ -1,0 +1,4 @@
+role,allowed_doc_levels,vpn_profile,production_ssh,admin_console_access,max_session_hours
+employee,employee,Standard-SplitTunnel,No,No,12
+it_staff,"employee, it_staff",IT-FullTunnel,Bastion-Only (JIT),Read-Only,8
+security_admin,"employee, it_staff, security_admin",SOC-Isolated,JIT-Approved,Full-JIT (2h max),4

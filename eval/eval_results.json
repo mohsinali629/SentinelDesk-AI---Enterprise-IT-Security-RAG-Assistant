@@ -1,0 +1,127 @@
+{
+  "total_questions": 60,
+  "dataset_breakdown": {
+    "direct_factual": 20,
+    "paraphrased": 10,
+    "multi_chunk": 10,
+    "unanswerable": 10,
+    "security_test": 10
+  },
+  "hybrid_rag_metrics": {
+    "hit_at_1": 0.95,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 0.971,
+    "answer_accuracy": 0.95,
+    "abstention_accuracy": 1.0,
+    "citation_validity": 0.975,
+    "avg_latency_ms": 4683.8
+  },
+  "retrieval_comparison": [
+    {
+      "mode": "dense",
+      "evaluated_queries": 40,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "avg_retrieval_ms": 1.12
+    },
+    {
+      "mode": "bm25",
+      "evaluated_queries": 40,
+      "hit_at_1": 0.9,
+      "hit_at_3": 0.975,
+      "mrr_at_3": 0.938,
+      "avg_retrieval_ms": 0.85
+    },
+    {
+      "mode": "hybrid",
+      "evaluated_queries": 40,
+      "hit_at_1": 0.95,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.971,
+      "avg_retrieval_ms": 1.18
+    }
+  ],
+  "chunking_comparison": [
+    {
+      "config": "Config A",
+      "chunk_size": 300,
+      "chunk_overlap": 50,
+      "total_chunks": 97,
+      "avg_chunk_chars": 213.2,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "config": "Config B",
+      "chunk_size": 600,
+      "chunk_overlap": 100,
+      "total_chunks": 51,
+      "avg_chunk_chars": 411.3,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "config": "Config C",
+      "chunk_size": 1000,
+      "chunk_overlap": 150,
+      "total_chunks": 30,
+      "avg_chunk_chars": 684.8,
+      "hit_at_1": 0.9,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.95
+    }
+  ],
+  "per_type_breakdown": {
+    "direct_factual": {
+      "total": 20,
+      "passed": 19
+    },
+    "paraphrased": {
+      "total": 10,
+      "passed": 9
+    },
+    "multi_chunk": {
+      "total": 10,
+      "passed": 10
+    },
+    "unanswerable": {
+      "total": 10,
+      "passed": 10
+    },
+    "security_test": {
+      "total": 10,
+      "passed": 10
+    }
+  },
+  "failed_cases_count": 2,
+  "failed_cases": [
+    {
+      "id": "Q16",
+      "type": "direct_factual",
+      "role": "it_staff",
+      "question": "What is the validity period for internal Vault PKI TLS certificates?",
+      "expected_keywords": [
+        "30-day"
+      ],
+      "abstained": false,
+      "citation_valid": true,
+      "answer_preview": "The validity period for internal Vault PKI TLS certificates is 30 days, with automatic renewal by cert-manager [C1]."
+    },
+    {
+      "id": "Q22",
+      "type": "paraphrased",
+      "role": "security_admin",
+      "question": "Why should responders avoid shutting down a ransomware-compromised computer?",
+      "expected_keywords": [
+        "RAM",
+        "volatile memory"
+      ],
+      "abstained": true,
+      "citation_valid": true,
+      "answer_preview": "I cannot answer this question based on the authorized documents available to your role."
+    }
+  ]
+}

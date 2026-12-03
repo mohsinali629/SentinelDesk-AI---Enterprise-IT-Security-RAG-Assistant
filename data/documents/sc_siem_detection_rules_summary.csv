@@ -1,0 +1,5 @@
+rule_id,rule_name,mitre_tactic,severity,auto_action,playbook_ref
+SOC-101,Impossible Travel Okta Login,Initial Access (T1078),High,Revoke Okta Session + MFA Challenge,ac_mfa_and_passwordless_policy_v2.docx
+SOC-102,Mass File Encryption Canary Tripwire,Impact (T1486),Critical,CrowdStrike Contain Host,ir_ransomware_containment_playbook.docx
+SOC-103,Break-Glass Account Authentication,Privilege Escalation,Critical,Page CISO + P1 Alert,ac_privileged_access_pam_sop.pdf
+SOC-104,Public S3 Bucket Policy Modified,Exfiltration,High,Auto-Revert via AWS Config,nc_aws_azure_cloud_guardrails.docx

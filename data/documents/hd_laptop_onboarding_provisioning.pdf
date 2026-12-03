@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1246 >> stream
+BT
+/F1 14 Tf
+1 0 0 1 54 750 Tm
+(Employee Laptop Provisioning & Zero-Touch Enrollment SOP) Tj
+/F1 12 Tf
+1 0 0 1 54 716 Tm
+(1. Standard Hardware & OS) Tj
+/F1 10 Tf
+1 0 0 1 54 699 Tm
+(Standard engineering laptops are MacBook Pro 14-inch \(M4 Pro, 32GB RAM\) running) Tj
+/F1 10 Tf
+1 0 0 1 54 684 Tm
+(macOS 15+ or Dell XPS 15 \(Ubuntu 24.04 LTS / Windows 11 Enterprise\). All devices) Tj
+/F1 10 Tf
+1 0 0 1 54 669 Tm
+(ship with FileVault or BitLocker full-disk encryption enabled.) Tj
+/F1 12 Tf
+1 0 0 1 54 639 Tm
+(2. Zero-Touch MDM Enrollment) Tj
+/F1 10 Tf
+1 0 0 1 54 622 Tm
+(macOS devices enroll automatically via Apple Business Manager into Jamf Pro;) Tj
+/F1 10 Tf
+1 0 0 1 54 607 Tm
+(Windows devices enroll via Autopilot into Microsoft Intune. Required baseline) Tj
+/F1 10 Tf
+1 0 0 1 54 592 Tm
+(agents: CrowdStrike Falcon, Tailscale VPN, Okta Verify, and 1Password Enterprise.) Tj
+/F1 12 Tf
+1 0 0 1 54 562 Tm
+(3. Replacement & Hardware SLA) Tj
+/F1 10 Tf
+1 0 0 1 54 545 Tm
+(Broken or lost laptops must be reported to `#it-helpdesk` within 2 hours. Loaner) Tj
+/F1 10 Tf
+1 0 0 1 54 530 Tm
+(laptops are dispatched from regional IT hubs within 4 business hours for local) Tj
+/F1 10 Tf
+1 0 0 1 54 515 Tm
+(staff or overnight courier for remote staff.) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001539 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1609
+%%EOF
