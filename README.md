@@ -34,6 +34,12 @@ Modern IT Support and Security Operations (SOC) teams rely on dozens of scattere
 │       ├── run_chunking_exp.py  # Runs Config A (300/50), B (600/100), C (1000/150) comparison
 │       └── run_evaluation.py    # Runs 60-question eval across Dense, BM25, Hybrid
 ├── frontend/                    # React + Vite interactive web application
+|    ├──public
+|      ├── favicon.png
+|      ├── Home page.png
+|      ├── Knowledge Assistant.png
+|      ├── Evaluation.png
+|      ├── About & Tech.png
 ├── data/
 │   ├── documents/               # 28 domain-specific IT & Security documents
 │   └── metadata.json            # Document metadata (source, category, version, date, access_level, status)
